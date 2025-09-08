@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <video  id="video" autoplay muted></video>
+        <div class="buttons">
+           
+            <button onclick="setFilter('blur(10px)')" >Blur</button>
+            <button onclick="setFilter('brightness(150%)')">Bright</button>
+            <button onclick="setFilter('contrast(150%)')">contrasrt</button>
+            <button onclick="setFilter('grayscale(100%)')">Grey</button>
+            <button onclick="setFilter('brightness(110%) contrast(120%) saturate(130%) blur(1px)');">Glow</button>
+            <button onclick="setFilter('sepia(100%) contrast(90%) brightness(110%)');">Sunlight</button>
+            <button onclick="setFilter('grayscale(100%) contrast(120%) brightness(90%)');">Cool</button>
+            <button onclick="setFilter('saturate(200%) brightness(180%)')">Shine</button>
+          <button onclick="setFilter('brightness(1.55) contrast(1.3) saturate(1.8)')">Crystal Clear</button>
+            <button onclick="setFilter(' brightness(0.8) contrast(1.20) saturate(0.5) sepia(0.6) hue-rotate(-10deg) blur(0.3px)')"> Aesthetic </button>
+            <button onclick="setFilter('brightness(2)')">Light</button>
+<button onclick="setFilter('brightness(0.95) contrast(1.1) saturate(1.3) sepia(0.2) hue-rotate(240deg) blur(0.7px) drop-shadow(0 0 10px rgba(102, 51, 153, 0.4))')">Fairy Grunge</button>
+
+            
+        </div>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(192, 255, 195);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container{
+    height: 90%;
+    width: 90%;
+    display: flex;
+}
+
+#video{
+    height: 100%;
+    width: 50%;
+   transform: scaleX(-1);
+   
+}
+.buttons{
+
+    height: 100%;
+    width: 50%;
+    padding: 10px;
+    display: grid;
+    justify-content: center;
+    grid-auto-flow: column;
+    overflow: hidden;
+  grid-template-columns: repeat(4, 0fr); /* 3 columns */
+      grid-template-rows: repeat(4, 0fr);
+      gap: 20px;
+}
+button{
+    height: 100px;
+    width: 100px;
+ border-radius: 15px;
+color: white;
+font-size: 1.2rem;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background: rgb(4, 17, 86);
+transition: transform 0.4s ease;
+}
+button:hover{
+ 
+   transform: scale(1.1);
+   box-shadow: 1px 1px 2px rgb(4, 17, 86) ;
+}
+
+@media (max-width: 700px) {
+  body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+  #video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+  }
+
+  .buttons {
+    height: 20%;
+    position: absolute;
+    bottom: 2%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px;
+    gap: 10px;
+    scrollbar-width: none; 
+  
+    
+  }
+
+  .buttons::-webkit-scrollbar {
+    display: none; 
+  }
+
+  .buttons button {
+    flex: 0 0 auto;
+    border: none;
+    padding-left: 10px;
+    height: 80px;
+    width: 80px;
+    font-size: 0.9rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.345);
+    font-size: 1.1rem;
+    transition: transform 0.5 ease;
+    color: darkred;
+    
+  }
+  button:nth-child(1){
+    margin: 70vw;
+  }
+  button:hover{
+    transform: scale(1.2);
+    box-shadow: 2px 1px 6px black;
+    background-color: rgba(255, 255, 255, 0.593);
+  }
+ 
+}
+#btn{
+opacity: 0;
+}
